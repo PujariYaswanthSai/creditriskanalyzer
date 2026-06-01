@@ -1,0 +1,30 @@
+# VCS
+.git
+.gitignore
+
+# Python cache and env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Local runtime/data artifacts
+models/
+data/
+notebooks/generated_charts/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
